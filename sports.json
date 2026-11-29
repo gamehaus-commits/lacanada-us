@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T08:15:00-08:00",
+  "generated_at": "2026-11-29T08:18:00-08:00",
   "school_year": "2026-2027",
   "header": "School Year 2026-2027 Sports Results",
   "source": "MaxPreps",
@@ -14,7 +14,7 @@
         },
         {
           "sport": "Basketball",
-          "record": "2-0",
+          "record": "5-1",
           "url": "https://www.maxpreps.com/ca/la-canada/flintridge-prep-wolves/basketball/"
         }
       ],
@@ -41,20 +41,20 @@
         },
         {
           "sport": "Basketball",
-          "record": "1-0",
+          "record": "4-1",
           "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/basketball/"
         }
       ],
       "women": [
         {
           "sport": "Basketball",
-          "record": "1-1",
+          "record": "1-4",
           "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/basketball/girls/"
         },
         {
           "sport": "Volleyball",
           "record": "19-11",
-          "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/volleyball/girls/"
+          "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/volleyball/"
         }
       ]
     },
@@ -68,7 +68,7 @@
         },
         {
           "sport": "Basketball",
-          "record": "2-0",
+          "record": "6-0",
           "url": "https://www.maxpreps.com/ca/la-canada/st-francis-golden-knights/basketball/"
         }
       ],
