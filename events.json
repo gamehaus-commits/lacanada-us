@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-22T08:00:00-08:00",
+  "generated_at": "2026-11-29T08:18:00-08:00",
   "window_home": {
-    "from": "2026-11-22",
-    "to": "2026-11-29",
+    "from": "2026-11-29",
+    "to": "2026-12-06",
     "days": 7
   },
   "window_calendar": {
-    "from": "2026-11-22",
-    "to": "2027-02-15",
-    "days": 85
+    "from": "2026-11-29",
+    "to": "2027-01-13",
+    "days": 45
   },
   "filters": {
     "city": "Drop blue commission and council meetings. Music in the Park 2026 ended 2026-08-30.",
@@ -63,124 +63,40 @@
   },
   "events": [
     {
-      "id": "rosebowl-2026-11-22-adoption",
-      "source": "rosebowl",
-      "title": "Best Friends Super Adoption",
-      "date": "2026-11-22",
-      "start": "11:00",
-      "end": null,
-      "time_label": "11:00 AM",
-      "place": "Rose Bowl Stadium, Pasadena",
-      "url": "https://www.rosebowlstadium.com/events/calendar/list",
-      "home": true
-    },
-    {
-      "id": "lchs-2026-11-23-gbb",
+      "id": "lchs-2026-12-02-bbb",
       "source": "lchs",
-      "title": "LCHS Varsity Girls Basketball vs Bishop Amat",
-      "date": "2026-11-23",
-      "start": "17:30",
-      "end": "19:00",
-      "time_label": "5:30 PM",
+      "title": "LCHS Varsity Boys Basketball vs Aliso Niguel",
+      "date": "2026-12-02",
+      "start": "16:20",
+      "end": "17:50",
+      "time_label": "4:20 PM",
       "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
-      "url": "https://www.maxpreps.com/ca/basketball/girls/game/bishop-amat-la-puente-vs-la-canada/11-23-2026/",
+      "url": "https://www.maxpreps.com/ca/basketball/game/aliso-niguel-aliso-viejo-vs-la-canada/12-2-2026/",
       "home": true
-    },
-    {
-      "id": "lchs-2026-11-23-bbb",
-      "source": "lchs",
-      "title": "LCHS Varsity Boys Basketball vs Charter Oak",
-      "date": "2026-11-23",
-      "start": "17:00",
-      "end": "18:30",
-      "time_label": "5:00 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
-      "url": "https://www.maxpreps.com/ca/basketball/game/charter-oak-covina-vs-la-canada/11-23-2026/",
-      "home": true
-    },
-    {
-      "id": "lchs-2026-11-24-bbb",
-      "source": "lchs",
-      "title": "LCHS Varsity Boys Basketball vs Calvary Baptist",
-      "date": "2026-11-24",
-      "start": "20:00",
-      "end": "21:30",
-      "time_label": "8:00 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
-      "url": "https://www.maxpreps.com/ca/basketball/game/calvary-baptist-la-verne-vs-la-canada/11-24-2026/",
-      "home": true
-    },
-    {
-      "id": "city-2026-11-26-turkey-run",
-      "source": "city",
-      "title": "33rd Annual Thanksgiving Day Run and Food Drive",
-      "date": "2026-11-26",
-      "start": "08:15",
-      "end": "10:00",
-      "time_label": "5K 8:15 AM, Kids\u2019 Mile 9:30 AM",
-      "place": "Olberz Park, One Civic Center Drive",
-      "url": "https://cclcf.org/run/",
-      "home": false
-    },
-    {
-      "id": "city-2026-11-26-thanksgiving-closed",
-      "source": "city",
-      "title": "City Hall Closed in Observance of Thanksgiving Holiday",
-      "date": "2026-11-26",
-      "start": null,
-      "end": null,
-      "time_label": "Nov 26\u201327",
-      "place": "City of La Ca\u00f1ada Flintridge",
-      "url": "https://lcf.ca.gov/calendar/",
-      "home": false
-    },
-    {
-      "id": "rosebowl-2026-11-26-trot",
-      "source": "rosebowl",
-      "title": "Rose Bowl Turkey Trot",
-      "date": "2026-11-26",
-      "start": "08:30",
-      "end": null,
-      "time_label": "8:30 AM",
-      "place": "Rose Bowl Stadium, Pasadena",
-      "url": "https://www.rosebowlstadium.com/events/calendar/list",
-      "home": false
-    },
-    {
-      "id": "lchs-2026-11-27-bbb",
-      "source": "lchs",
-      "title": "LCHS Varsity Boys Basketball vs El Dorado",
-      "date": "2026-11-27",
-      "start": "18:30",
-      "end": "20:00",
-      "time_label": "6:30 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
-      "url": "https://www.maxpreps.com/ca/basketball/game/el-dorado-placentia-vs-la-canada/11-27-2026/",
-      "home": true
-    },
-    {
-      "id": "rosebowl-2026-11-28-usc",
-      "source": "rosebowl",
-      "title": "USC vs UCLA Football",
-      "date": "2026-11-28",
-      "start": "12:30",
-      "end": null,
-      "time_label": "12:30 PM",
-      "place": "Rose Bowl Stadium, Pasadena",
-      "url": "https://www.rosebowlstadium.com/events/calendar/list",
-      "home": false
     },
     {
       "id": "lchs-2026-12-02-gbb",
       "source": "lchs",
       "title": "LCHS Varsity Girls Basketball vs Orange Lutheran",
       "date": "2026-12-02",
-      "start": "15:30",
-      "end": "17:00",
-      "time_label": "3:30 PM",
+      "start": "17:00",
+      "end": "18:30",
+      "time_label": "5:00 PM",
       "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/girls/game/la-canada-vs-orange-lutheran/12-2-2026/",
-      "home": false
+      "home": true
+    },
+    {
+      "id": "lchs-2026-12-03-bbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Boys Basketball vs Palm Desert",
+      "date": "2026-12-03",
+      "start": "16:20",
+      "end": "17:50",
+      "time_label": "4:20 PM",
+      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-palm-desert/12-3-2026/",
+      "home": true
     },
     {
       "id": "city-2026-12-04-festival-lights",
@@ -192,6 +108,42 @@
       "time_label": "4:00\u20136:30 PM",
       "place": "Memorial Park",
       "url": "https://lcf.ca.gov/calendar/",
+      "home": true
+    },
+    {
+      "id": "lchs-2026-12-05-bbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Boys Basketball vs Torrance",
+      "date": "2026-12-05",
+      "start": "11:20",
+      "end": "12:50",
+      "time_label": "11:20 AM",
+      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-torrance/12-5-2026/",
+      "home": true
+    },
+    {
+      "id": "lchs-2026-12-07-bbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Boys Basketball vs Ontario Christian",
+      "date": "2026-12-07",
+      "start": "18:00",
+      "end": "19:30",
+      "time_label": "6:00 PM",
+      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-ontario-christian/12-7-2026/",
+      "home": false
+    },
+    {
+      "id": "lchs-2026-12-07-gbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Girls Basketball vs Jordan",
+      "date": "2026-12-07",
+      "start": "17:30",
+      "end": "19:00",
+      "time_label": "5:30 PM",
+      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/girls/game/jordan-long-beach-vs-la-canada/12-7-2026/",
       "home": false
     },
     {
@@ -204,6 +156,30 @@
       "time_label": "6:00\u20137:00 PM",
       "place": "LCUSD",
       "url": "https://www.lcusd.net/apps/events/2026/12/8/61407533/?id=0",
+      "home": false
+    },
+    {
+      "id": "lchs-2026-12-09-bbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Boys Basketball vs Bishop Amat",
+      "date": "2026-12-09",
+      "start": "19:30",
+      "end": "21:00",
+      "time_label": "7:30 PM",
+      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/game/bishop-amat-la-puente-vs-la-canada/12-9-2026/",
+      "home": false
+    },
+    {
+      "id": "lchs-2026-12-11-bbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Boys Basketball vs Brea Olinda",
+      "date": "2026-12-11",
+      "start": "15:30",
+      "end": "17:00",
+      "time_label": "3:30 PM",
+      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/game/brea-olinda-vs-la-canada/12-11-2026/",
       "home": false
     },
     {
@@ -276,42 +252,6 @@
       "time_label": "10:00 AM\u20131:00 PM",
       "place": "St. Francis High School",
       "url": "https://www.sfhs.net/admissions/becoming-a-golden-knight/open-house",
-      "home": false
-    },
-    {
-      "id": "sfhs-2027-01-23-entrance-exam",
-      "source": "sfhs",
-      "title": "St. Francis High School Entrance Exam",
-      "date": "2027-01-23",
-      "start": "08:30",
-      "end": "12:30",
-      "time_label": "8:30 AM\u201312:30 PM",
-      "place": "St. Francis High School",
-      "url": "https://www.sfhs.net/admissions/becoming-a-golden-knight",
-      "home": false
-    },
-    {
-      "id": "sfhs-2027-01-23-application-deadline",
-      "source": "sfhs",
-      "title": "St. Francis High School Application Deadline",
-      "date": "2027-01-23",
-      "start": null,
-      "end": null,
-      "time_label": "12:30 PM",
-      "place": "St. Francis High School",
-      "url": "https://www.sfhs.net/admissions/becoming-a-golden-knight",
-      "home": false
-    },
-    {
-      "id": "sfhs-2027-02-06-interviews",
-      "source": "sfhs",
-      "title": "St. Francis High School Interviews",
-      "date": "2027-02-06",
-      "start": "08:00",
-      "end": "16:00",
-      "time_label": "8:00 AM\u20134:00 PM",
-      "place": "St. Francis High School",
-      "url": "https://www.sfhs.net/admissions/becoming-a-golden-knight/interview",
       "home": false
     }
   ]
