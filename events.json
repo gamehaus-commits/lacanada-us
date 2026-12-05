@@ -21,7 +21,7 @@
   "sources": [
     {
       "id": "city",
-      "name": "City of La Ca\u00f1ada Flintridge",
+      "name": "City of La Cañada Flintridge",
       "url": "https://lcf.ca.gov/calendar/"
     },
     {
@@ -51,15 +51,15 @@
     }
   ],
   "featured_event": {
-    "title": "Festival in Lights",
-    "theme": "Holiday Lights",
-    "date": "2026-12-04",
-    "expires_on": "2026-12-05",
-    "time_label": "4:00\u20136:30 PM",
-    "place": "Memorial Park",
-    "also": "",
-    "blurb": "City of La Ca\u00f1ada Flintridge Festival in Lights at Memorial Park.",
-    "url": "https://lcf.ca.gov/calendar/"
+    "title": "Rose Bowl Flea Market",
+    "theme": "Flea Market",
+    "date": "2026-12-13",
+    "expires_on": "2026-12-14",
+    "time_label": "5:00 AM (VIP) / 9:00 AM regular",
+    "place": "Rose Bowl Stadium, Pasadena",
+    "also": "VIP early entry at 5:00 AM; regular admission at 9:00 AM.",
+    "blurb": "Monthly Rose Bowl Flea Market. VIP early entry at 5:00 AM; regular admission starts at 9:00 AM.",
+    "url": "https://www.rosebowlstadium.com/events/calendar/list"
   },
   "events": [
     {
@@ -70,7 +70,7 @@
       "start": "16:20",
       "end": "17:50",
       "time_label": "4:20 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/aliso-niguel-aliso-viejo-vs-la-canada/12-2-2026/",
       "home": true
     },
@@ -82,7 +82,7 @@
       "start": "17:00",
       "end": "18:30",
       "time_label": "5:00 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/girls/game/la-canada-vs-orange-lutheran/12-2-2026/",
       "home": true
     },
@@ -94,7 +94,7 @@
       "start": "16:20",
       "end": "17:50",
       "time_label": "4:20 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-palm-desert/12-3-2026/",
       "home": true
     },
@@ -105,7 +105,7 @@
       "date": "2026-12-04",
       "start": "16:00",
       "end": "18:30",
-      "time_label": "4:00\u20136:30 PM",
+      "time_label": "4:00–6:30 PM",
       "place": "Memorial Park",
       "url": "https://lcf.ca.gov/calendar/",
       "home": true
@@ -118,7 +118,7 @@
       "start": "11:20",
       "end": "12:50",
       "time_label": "11:20 AM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-torrance/12-5-2026/",
       "home": true
     },
@@ -130,7 +130,7 @@
       "start": "18:00",
       "end": "19:30",
       "time_label": "6:00 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-ontario-christian/12-7-2026/",
       "home": false
     },
@@ -142,7 +142,7 @@
       "start": "17:30",
       "end": "19:00",
       "time_label": "5:30 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/girls/game/jordan-long-beach-vs-la-canada/12-7-2026/",
       "home": false
     },
@@ -153,7 +153,7 @@
       "date": "2026-12-08",
       "start": "18:00",
       "end": "19:00",
-      "time_label": "6:00\u20137:00 PM",
+      "time_label": "6:00–7:00 PM",
       "place": "LCUSD",
       "url": "https://www.lcusd.net/apps/events/2026/12/8/61407533/?id=0",
       "home": false
@@ -166,7 +166,7 @@
       "start": "19:30",
       "end": "21:00",
       "time_label": "7:30 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/bishop-amat-la-puente-vs-la-canada/12-9-2026/",
       "home": false
     },
@@ -178,7 +178,7 @@
       "start": "15:30",
       "end": "17:00",
       "time_label": "3:30 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/brea-olinda-vs-la-canada/12-11-2026/",
       "home": false
     },
@@ -214,7 +214,7 @@
       "start": "16:00",
       "end": "17:30",
       "time_label": "4:00 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-lakeside-lake-elsinore/12-21-2026/",
       "home": false
     },
@@ -226,7 +226,7 @@
       "start": "19:00",
       "end": "20:30",
       "time_label": "7:00 PM",
-      "place": "La Ca\u00f1ada High School, 4463 Oak Grove Dr",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
       "url": "https://www.maxpreps.com/ca/basketball/game/flintridge-prep-la-canada-vs-la-canada/12-22-2026/",
       "home": false
     },
@@ -249,7 +249,7 @@
       "date": "2027-01-09",
       "start": "10:00",
       "end": "13:00",
-      "time_label": "10:00 AM\u20131:00 PM",
+      "time_label": "10:00 AM–1:00 PM",
       "place": "St. Francis High School",
       "url": "https://www.sfhs.net/admissions/becoming-a-golden-knight/open-house",
       "home": false
