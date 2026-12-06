@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:18:00-08:00",
+  "generated_at": "2026-12-06T08:12:00-08:00",
   "school_year": "2026-2027",
   "header": "School Year 2026-2027 Sports Results",
   "source": "MaxPreps",
@@ -14,14 +14,19 @@
         },
         {
           "sport": "Basketball",
-          "record": "5-1",
+          "record": "6-1",
           "url": "https://www.maxpreps.com/ca/la-canada/flintridge-prep-wolves/basketball/"
+        },
+        {
+          "sport": "Soccer",
+          "record": "0-2",
+          "url": "https://www.maxpreps.com/ca/la-canada/flintridge-prep-wolves/soccer/winter/"
         }
       ],
       "women": [
         {
           "sport": "Basketball",
-          "record": "3-1",
+          "record": "4-2",
           "url": "https://www.maxpreps.com/ca/la-canada/flintridge-prep-wolves/basketball/girls/"
         },
         {
@@ -41,15 +46,25 @@
         },
         {
           "sport": "Basketball",
-          "record": "4-1",
+          "record": "7-2",
           "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/basketball/"
+        },
+        {
+          "sport": "Soccer",
+          "record": "0-4-1",
+          "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/soccer/winter/"
         }
       ],
       "women": [
         {
           "sport": "Basketball",
-          "record": "1-4",
+          "record": "4-5",
           "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/basketball/girls/"
+        },
+        {
+          "sport": "Soccer",
+          "record": "1-0",
+          "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/soccer/girls/winter/"
         },
         {
           "sport": "Volleyball",
@@ -70,6 +85,11 @@
           "sport": "Basketball",
           "record": "6-0",
           "url": "https://www.maxpreps.com/ca/la-canada/st-francis-golden-knights/basketball/"
+        },
+        {
+          "sport": "Soccer",
+          "record": "1-2",
+          "url": "https://www.maxpreps.com/ca/la-canada/st-francis-golden-knights/soccer/winter/"
         }
       ],
       "women": []
