@@ -1,1 +1,78 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "generated_at": "2026-12-20T08:15:00-08:00",
+  "window_home": {
+    "from": "2026-12-20",
+    "to": "2026-12-27",
+    "days": 7
+  },
+  "window_calendar": {
+    "from": "2026-12-20",
+    "to": "2027-02-03",
+    "days": 45
+  },
+  "filters": {
+    "city": "Drop blue commission and council meetings. Music in the Park 2026 ended 2026-08-30.",
+    "sfhs": "Varsity football (all games, home or away) and varsity basketball. Timed events only. Prefer iCal feed.",
+    "lcusd_district": "District iCal https://www.lcusd.net/apps/events/ical/?id=0. Drop GATE.",
+    "lchs_athletics": "Varsity football (all games), basketball, and baseball. Timed games with opponent.",
+    "flintridge_prep": "Varsity football (all games, home or away).",
+    "rosebowl": "Public events from rosebowlstadium.com/events/calendar/list. Major concerts, games, flea markets, runs. Drop Public Tours."
+  },
+  "sources": [
+    {
+      "id": "city",
+      "name": "City of La Cañada Flintridge",
+      "url": "https://lcf.ca.gov/calendar/"
+    },
+    {
+      "id": "sfhs",
+      "name": "St. Francis High School",
+      "url": "https://www.sfhs.net/calendar"
+    },
+    {
+      "id": "district",
+      "name": "LCUSD District Calendar",
+      "url": "https://www.lcusd.net/apps/events/ical/?id=0"
+    },
+    {
+      "id": "lchs",
+      "name": "LCHS athletics / MaxPreps",
+      "url": "https://www.maxpreps.com/ca/la-canada/la-canada-spartans/"
+    },
+    {
+      "id": "prep",
+      "name": "Flintridge Preparatory School",
+      "url": "https://www.maxpreps.com/ca/la-canada/flintridge-prep-wolves/football/schedule/"
+    },
+    {
+      "id": "rosebowl",
+      "name": "Rose Bowl Stadium",
+      "url": "https://www.rosebowlstadium.com/events/calendar/list"
+    }
+  ],
+  "featured_event": {
+    "title": "Rose Bowl Half Marathon & 5K",
+    "theme": "Race",
+    "date": "2027-01-17",
+    "expires_on": "2027-01-18",
+    "time_label": "TBD",
+    "place": "Rose Bowl Stadium, Pasadena",
+    "also": "Half Marathon and 5K. Start time TBD. Check the Rose Bowl site for updates.",
+    "blurb": "Annual Rose Bowl Half Marathon & 5K. Course runs through Pasadena landmarks and finishes inside the stadium. Start time TBD.",
+    "url": "https://www.rosebowlstadium.com/events/calendar/list"
+  },
+  "events": [
+    {
+      "id": "lchs-2026-12-21-bbb",
+      "source": "lchs",
+      "title": "LCHS Varsity Boys Basketball vs Lakeside",
+      "date": "2026-12-21",
+      "start": "16:00",
+      "end": null,
+      "time_label": "4:00 PM",
+      "place": "La Cañada High School, 4463 Oak Grove Dr",
+      "url": "https://www.maxpreps.com/ca/basketball/game/la-canada-vs-lakeside-lake-elsinore/12-21-2026/",
+      "home": true
+    }
+  ]
+}
